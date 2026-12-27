@@ -391,3 +391,5 @@ button.vis-spot:focus-visible, .vis-choice:focus-visible { outline: 3px solid va
 .watchframe { display: block; width: 100%; min-height: 420px; border: 0; background: transparent; color-scheme: normal; }
 @media (max-width: 600px) { .watchframe { min-height: 300px; } }
 #videos { scroll-margin-top: 5rem; }
+
+.facts .pill.brand { font: 600 .8rem/1.4 var(--ui); gap: .3rem; }
